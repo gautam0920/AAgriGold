@@ -1,0 +1,5 @@
+[
+  {"season": "Monsoon", "soilType": "Loamy", "crop": "Rice"},
+  {"season": "Winter", "soilType": "Sandy", "crop": "Wheat"},
+  {"season": "Summer", "soilType": "Clay", "crop": "Cotton"}
+]

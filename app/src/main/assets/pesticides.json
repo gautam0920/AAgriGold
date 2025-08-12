@@ -1,0 +1,5 @@
+[
+  {"crop": "Rice", "pesticide": "Chlorpyrifos", "use": "Controls stem borers"},
+  {"crop": "Wheat", "pesticide": "Imidacloprid", "use": "Manages aphids"},
+  {"crop": "Cotton", "pesticide": "Carbendazim", "use": "Fungal disease control"}
+]
